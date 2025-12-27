@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/Snake.dir/link.d CMakeFiles/Snake.dir/src/game.cpp.o CMakeFiles/Snake.dir/src/level.cpp.o CMakeFiles/Snake.dir/src/main.cpp.o CMakeFiles/Snake.dir/src/snake.cpp.o -o Snake  /usr/lib/libraylib.so -L/usr/lib -lraylib

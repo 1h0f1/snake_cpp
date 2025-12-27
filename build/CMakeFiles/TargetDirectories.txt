@@ -1,0 +1,3 @@
+/home/h0f1/Документы/snake/build/CMakeFiles/Snake.dir
+/home/h0f1/Документы/snake/build/CMakeFiles/edit_cache.dir
+/home/h0f1/Документы/snake/build/CMakeFiles/rebuild_cache.dir
